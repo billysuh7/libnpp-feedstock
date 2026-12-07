@@ -1,5 +1,5 @@
 {% set name = "libnpp" %}
-{% set version = "13.2.0.93" %}
+{% set version = "13.3.0.6" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -13,10 +13,10 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "545272cbc72db92b0a0148c80cc4032122ad93f3a748179659f43f08ae8a16b1" %}  # [linux64]
-{% set sha256 = "ca332c266ef903f6535a2b35cb7836a6f8fafd2037efab222a5f4d2821f597d3" %}  # [aarch64]
-{% set sha256 = "a99f6637db41b87e6b350049fbd82f60aa85404ba11740bdacbfb4422d85714d" %}  # [win64]
-{% set sha256 = "65d8cfa9cdbebae53b22d4589c2904d23d0c2c3ed80a32f8a3d5ff445cb1eaf3" %}  # [win and arm64]
+{% set sha256 = "a9b1418ac1fcabaa8b7baa613b9dc2b788e140d55b3cff5d8ac57d5bbfe8cfb3" %}  # [linux64]
+{% set sha256 = "f830e440a4a419277112048e23dac4c9644ba52b023d6138da9a61a85986ecde" %}  # [aarch64]
+{% set sha256 = "aa1ef831135c98d2c3f643788f8cff7441baae7075fb8b2127f836dcd4819865" %}  # [win64]
+{% set sha256 = "6005f4ed0ddd8a3f1560c32565931ce9a85613aae5249f04e49bffc133164069" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}-split
